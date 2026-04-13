@@ -1,0 +1,50 @@
+### 1. Get All Products
+GET http://localhost:5000/api/v1/products
+
+### 2. Create a New Product (POST)
+POST http://localhost:5000/api/v1/products
+Content-Type: application/json
+
+{
+  "name": "MacBook Pro M3 Max",
+  "description": "Apple's most powerful laptop.",
+  "price": 3499,
+  "category": "Electronics",
+  "brand": "Apple",
+  "stock": 15,
+  "coverImage": "macbook.jpg"
+}
+
+### 3. Get a Single Product (Replace ID below)
+# Note: First run the "GET All Products" above to copy a valid "_id" from the JSON, then put it here
+GET http://localhost:5000/api/v1/products/REPLACE_WITH_ACTUAL_ID
+
+### 4. Update a Product (PATCH)
+# Copy the ID again here
+PATCH http://localhost:5000/api/v1/products/REPLACE_WITH_ACTUAL_ID
+Content-Type: application/json
+
+{
+  "price": 3199,
+  "stock": 10
+}
+
+### 5. Delete a Product (DELETE)
+DELETE http://localhost:5000/api/v1/products/REPLACE_WITH_ACTUAL_ID
+
+### =============================== ###
+###        CATEGORY ENDPOINTS       ###
+### =============================== ###
+
+### 6. Get All Categories
+GET http://localhost:5000/api/v1/categories
+
+### 7. Create a New Category (POST)
+POST http://localhost:5000/api/v1/categories
+Content-Type: application/json
+
+{
+  "name": "Smartphones",
+  "description": "All kinds of mobile phones and accessories.",
+  "coverImage": "smartphones-cat.jpg"
+}

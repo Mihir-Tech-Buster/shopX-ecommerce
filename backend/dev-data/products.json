@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Apple iPhone 14 Pro",
+    "description": "The latest iPhone with Dynamic Island and 48MP camera.",
+    "price": 999,
+    "brand": "Apple",
+    "category": "Electronics",
+    "stock": 50,
+    "ratingsAverage": 4.8,
+    "ratingsQuantity": 120,
+    "coverImage": "iphone14pro.jpg"
+  },
+  {
+    "name": "Samsung Galaxy S23 Ultra",
+    "description": "Android flagship with S-Pen, 200MP camera, and 120Hz display.",
+    "price": 1199,
+    "brand": "Samsung",
+    "category": "Electronics",
+    "stock": 35,
+    "ratingsAverage": 4.7,
+    "ratingsQuantity": 85,
+    "coverImage": "s23ultra.jpg"
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "description": "Industry-leading noise canceling wireless headphones.",
+    "price": 398,
+    "brand": "Sony",
+    "category": "Electronics",
+    "stock": 75,
+    "ratingsAverage": 4.9,
+    "ratingsQuantity": 200,
+    "coverImage": "sonyheadphones.jpg"
+  }
+]
